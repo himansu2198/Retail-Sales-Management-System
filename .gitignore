@@ -1,0 +1,4 @@
+backend/data/sales_data.csv
+node_modules/
+dist/
+.env
